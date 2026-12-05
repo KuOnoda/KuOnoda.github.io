@@ -26,7 +26,7 @@ redirect_from:
 
 ## Preprints
 
-- **Ku Onoda**, Haruto Kawano, Shota Takashiro, and Kohei Hayashi. "How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time." arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2611.12324) · [Code](https://github.com/third-intelligence/WARC)
+- **Ku Onoda**, Haruto Kawano, Shota Takashiro, and Kohei Hayashi. "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time." arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2611.12324) · [Code](https://github.com/third-intelligence/WARC) · [ARC Prize Honorable Mention](https://arcprize.org/competitions/2026)
 - Yuta Oshima\*, **Ku Onoda\***, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, and Hiroki Furuta. "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation." arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2609.35530) · [Code](https://github.com/KuOnoda/AutoRef)<br>
   \* Equal contribution.
 
@@ -36,6 +36,8 @@ redirect_from:
 - **Ku Onoda**, Paavo Parmas, and Yutaka Matsuo. "Efficient and Low Bias Policy Gradient Estimation in Contact Rich Differentiable Simulation." *The 39th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2025)*, 2025. [Paper](https://doi.org/10.11517/pjsai.JSAI2025.0_1S5GS204)
 
 ## Awards and scholarships
+
+- [ARC Prize 2026 Paper Track — Honorable Mention](https://arcprize.org/competitions/2026), December 2026 (WARC paper).
 
 - [JSAI Annual Conference Student Incentive Award](https://www.ai-gakkai.or.jp/about/award/jsai_award-conf-s/), General Session, Oral Presentation Division, 39th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2025), May 2025
 - JGC-S Scholarship Foundation grant scholarship, Apr 2025 - Mar 2026
