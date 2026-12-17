@@ -19,6 +19,6 @@ Official PyTorch implementation of Multi-Axis Max@K Reinforcement Learning for r
 
 ## [AutoRef](https://github.com/KuOnoda/AutoRef)
 
-Official implementation of AutoRef, a method that optimizes the executable harness around frozen image generation and reasoning models for agentic multi-reference image generation.
+Official implementation of AutoRef, a method that optimizes the executable harness around frozen image generation and reasoning models for agentic multi-reference image generation. Accepted at ICLR 2027.
 
 [Paper](https://arxiv.org/abs/2609.35530) · [Code](https://github.com/KuOnoda/AutoRef)

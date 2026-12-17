@@ -21,14 +21,15 @@ redirect_from:
 
 ## Peer-reviewed publications
 
+- Yuta Oshima\*, **Ku Onoda\***, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, and Hiroki Furuta. "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation." *International Conference on Learning Representations (ICLR)*, 2027. Accepted. [Paper](https://arxiv.org/abs/2609.35530) · [OpenReview](https://openreview.net/forum?id=e8sL4CCesk) · [Code](https://github.com/KuOnoda/AutoRef)<br>
+  \* Equal contribution.
+
 - **Ku Onoda**, Paavo Parmas, Hiroki Furuta, Soichiro Nishimori, Yuta Oshima, Shohei Taniguchi, and Yutaka Matsuo. "Multi-Axis Max@K Reinforcement Learning for Representative Diversity in Text-to-Image Generation." *IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)*, 2027. Accepted. [Paper](https://arxiv.org/abs/2607.14962) · [Code](https://github.com/KuOnoda/multi-axis-maxk)
 - **Ku Onoda**, Paavo Parmas, Manato Yaguchi, and Yutaka Matsuo. "Does 'Do Differentiable Simulators Give Better Policy Gradients?' Give Better Policy Gradients?" *International Conference on Learning Representations (ICLR)*, 2026. [Paper](https://arxiv.org/abs/2604.18161)
 
 ## Preprints
 
 - **Ku Onoda**, Haruto Kawano, Shota Takashiro, and Kohei Hayashi. "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time." arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2611.12324) · [Code](https://github.com/third-intelligence/WARC) · [ARC Prize Honorable Mention](https://arcprize.org/competitions/2026)
-- Yuta Oshima\*, **Ku Onoda\***, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, and Hiroki Furuta. "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation." arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2609.35530) · [Code](https://github.com/KuOnoda/AutoRef)<br>
-  \* Equal contribution.
 
 ## Domestic conference papers
 

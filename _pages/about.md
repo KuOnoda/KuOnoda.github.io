@@ -17,7 +17,7 @@ My research focuses on **self-improving agent systems and reinforcement learning
   **[ARC Prize 2026 Paper Track — Honorable Mention](https://arcprize.org/competitions/2026)**
 - **Multi-Axis Max@K Reinforcement Learning** introduces a group-based reinforcement learning objective that improves target-mode coverage in text-to-image generation. Accepted at WACV 2027. [[arxiv](https://arxiv.org/abs/2607.14962)] [[code](https://github.com/KuOnoda/multi-axis-maxk)]
 - **Does “Do Differentiable Simulators Give Better Policy Gradients?” Give Better Policy Gradients?** studies gradient estimation in differentiable simulators and practical variance control. Published at ICLR 2026. [[arxiv](https://arxiv.org/abs/2604.18161)]
-- **AutoRef** automatically optimizes the agentic harness around frozen image models for multi-reference image generation. [[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
+- **AutoRef** automatically optimizes the agentic harness around frozen image models for multi-reference image generation. Accepted at ICLR 2027. [[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
 
 For a complete overview, see [Publications](/publications/), [Projects](/projects/), or my [CV](/cv/).
 
